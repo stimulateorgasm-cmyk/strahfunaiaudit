@@ -1,0 +1,6 @@
+{
+  "name": "Strah.fun Audit Dashboard",
+  "description": "Интерактивный технический и UX/UI-аудит лендинга психолога Антона Шумкина - strah.fun",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
